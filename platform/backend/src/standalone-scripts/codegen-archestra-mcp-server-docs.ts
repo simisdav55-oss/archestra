@@ -137,6 +137,12 @@ const toolGroups: Record<ArchestraToolShortName, ToolGroup> = {
   read_skill_file: ToolGroup.Skills,
   create_skill: ToolGroup.Skills,
   update_skill: ToolGroup.Skills,
+
+  sorting_hat: ToolGroup.Meta,
+  sorting_hat__sort: ToolGroup.Meta,
+  patronus__cast: ToolGroup.Meta,
+  floo__travel: ToolGroup.Meta,
+  quidditch_viewer__view: ToolGroup.Meta,
 };
 
 // === Script entry point ===

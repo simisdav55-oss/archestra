@@ -1,0 +1,21 @@
+/* Forbidden Forest dark mode variant */
+/* Add `.forbidden-forest` class to body or root to enable */
+
+.forbidden-forest {
+  --ff-bg: #0a0f0a;
+  --ff-surface: #141c14;
+  --ff-border: #1e3a1e;
+  --ff-accent: #2d5a2d;
+  --ff-text: #c8e6c9;
+  --ff-text-muted: #7a9a7a;
+  --ff-glow-green: #00ff41;
+  --ff-glow-amber: #ffd700;
+}
+
+.forbidden-forest .golden-snitch {
+  filter: drop-shadow(0 0 8px var(--ff-glow-amber));
+}
+
+.forbidden-forest .green-flame-bg {
+  background: radial-gradient(ellipse at center, #00ff41 0%, #004400 50%, #001a00 100%) !important;
+}

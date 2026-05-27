@@ -138,6 +138,13 @@ export const TOOL_PERMISSIONS: Record<
   // makes a personal skill, update_skill re-checks the target skill's scope.
   create_skill: { resource: "skill", action: "create" },
   update_skill: { resource: "skill", action: "update" },
+
+  // Sorting Hat — available to all (fun tools, no special permissions needed)
+  sorting_hat: null,
+  sorting_hat__sort: null,
+  patronus__cast: null,
+  floo__travel: null,
+  quidditch_viewer__view: null,
 };
 
 /**
